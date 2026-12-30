@@ -1,13 +1,10 @@
-import { Component, ChangeDetectionStrategy } from '@angular/core';
-import { DxSplitterModule } from 'devextreme-angular/ui/splitter';
-import { DxFormModule } from 'devextreme-angular/ui/form';
-import { DxButtonModule } from 'devextreme-angular/ui/button';
+import { Component } from '@angular/core';
+import { DxSplitterModule, DxFormModule, DxButtonModule } from 'devextreme-angular';
 
 @Component({
   selector: 'app-root',
   imports: [DxSplitterModule, DxFormModule, DxButtonModule],
   templateUrl: './app.component.html',
-  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./app.component.scss'],
 })
 
