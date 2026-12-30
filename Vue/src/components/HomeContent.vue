@@ -44,7 +44,7 @@
 
 <script setup>
 import { ref } from 'vue';
-import 'devextreme/dist/css/dx.light.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.css';
 import DxForm from 'devextreme-vue/form';
 import DxButton from 'devextreme-vue/button';
 import { DxSplitter, DxItem } from 'devextreme-vue/splitter';
