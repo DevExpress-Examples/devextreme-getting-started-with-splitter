@@ -1,4 +1,4 @@
-import 'devextreme/dist/css/dx.light.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.css';
 import { useCallback, useState } from 'react';
 import Form, { type FormTypes } from 'devextreme-react/form';
 import Button from 'devextreme-react/button';
